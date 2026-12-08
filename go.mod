@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	github.com/ethereum/go-ethereum v1.17.10
 	gopkg.in/yaml.v3 v3.0.1
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
